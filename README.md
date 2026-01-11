@@ -114,9 +114,6 @@ Features are ranked by their contribution to the model's predictions. Higher imp
 - **Robustness**: Handles outliers and complex patterns better
 - **Flexibility**: Many hyperparameters for fine-tuning
 
-## Reference
-
-[Predictive Modeling of Auto MPG and Analysis of Engine Design Factors: Comparing the Impact of Weight and Displacement](https://zenodo.org/records/18203989?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjMyZWEzYzhiLTljMmYtNGZjMi1hNjRkLTIxYjQ4M2E4NzBmYSIsImRhdGEiOnt9LCJyYW5kb20iOiIzYjkwODc0OGY4N2Y3ZWFhYWExNGIxYzExZjc3NGJlNSJ9.waGFIea8cgpsJOriyG2i3lunsxJq8IHHMjn31PpENKQ2Fe9UTekma_b5Rgc8eJus3V3lqU624NapFfOh5FK81Q)
 
 ## License
 
@@ -125,5 +122,6 @@ MIT License
 ## Author
 
 Seonwoo Kang
+
 
 

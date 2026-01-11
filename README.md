@@ -6,7 +6,8 @@ An XGBoost-based machine learning model that predicts vehicle fuel efficiency (M
 
 The model achieves superior performance with an R-squared score of approximately 0.91+, explaining over 91% of the variance in MPG values with improved prediction accuracy through gradient boosting and early stopping techniques.
 
-<img src="https://github.com/sunwoo99999/auto_mpg_xgboost/blob/main/correlation_heatmap.png?raw=true"/>
+<img src="https://github.com/sunwoo99999/auto_mpg_xgboost/blob/main/correlation_heatmap.png?raw=true" height=300/> 
+<img src="https://github.com/sunwoo99999/auto_mpg_xgboost/blob/main/mpg_prediction_results.png?raw=true" height=300/>
 
 ## Installation
 
@@ -124,4 +125,5 @@ MIT License
 ## Author
 
 Seonwoo Kang
+
 
